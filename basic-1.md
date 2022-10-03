@@ -1,6 +1,7 @@
 ## Breakdown schets:
 
 
+![bd1](https://user-images.githubusercontent.com/112855711/193558270-c7556e55-db72-45b6-b7fa-b85d28700557.png)
 
 
 
