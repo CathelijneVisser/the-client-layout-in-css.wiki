@@ -4,3 +4,5 @@
 
 
 Ik heb een grid gemaakt via grid template en toen met grid area gebieden gemaakt en die vastgekoppeld aan mijn elementen. Het ging goed.
+
+https://cathelijnevisser.github.io/the-client-layout-in-css/src/basic/basic-layout-9.html
