@@ -3,6 +3,8 @@
 ![bd6](https://user-images.githubusercontent.com/112855711/193558641-1a2a3766-305c-4a15-ac71-947eec9e8966.png)
 
 
-Ik heb een grid gemaakt via grid template en toen met grid area gebieden gemaakt en die vastgekoppeld aan mijn elementen. Ik was eerst vergeten om bij de onderste row in de area's een derde erin te zetten dus dat ging even miss.
+Ik heb een grid gemaakt via grid template, de grid heeft verschillende grootes omdat de layout dat ook heeft. Met grid area heb ik gebieden gemaakt. Ik heb voor area's gekozen IPV grid-row en grid-collum omdat alle vlakken perfect rechthoekig zijn. Daarom was dit overschichtelijk en makkelijk. Daarna heb ik de area's en elementen gekoppelt.
+
+De collommen en rows heb ik beschreven met fractions. Ik heb de collumen 3 fractions gegeven een van 1 een van 2 en nog een van 1. Er zijn 2 rows die verdeelt zijn in 1, 4 fractions.
 
 https://cathelijnevisser.github.io/the-client-layout-in-css/src/basic/basic-layout-6.html
